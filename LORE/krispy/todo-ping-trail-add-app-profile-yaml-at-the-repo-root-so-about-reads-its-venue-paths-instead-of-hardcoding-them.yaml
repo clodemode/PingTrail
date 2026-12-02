@@ -26,3 +26,4 @@ entries:
     from MISSING_PROFILES.'
   depends_on:
   - spec-clode-every-target-app-declares-its-own-venue-paths-in-an-app-profile-at-its-repo-root-and-about-reads-them-never-hardcodes-them
+  created_at: '2026-10-09T23:52:44.975015+00:00'

@@ -35,3 +35,4 @@ entries:
   do_also: 'Reference implementation to read first: ping_trail/app/trail/services.py apply_ladder (the
     deactivate_missing branch), ping_trail/app/trail/discovery.py is_degraded, and ping_trail/app/trail/management/commands/discover_trail.py
     (the DEGRADED PASS guard added in v2). Tests live in app/trail/tests/test_classification.py::DegradedDiscoveryNeverRetiresARungTest.'
+  created_at: '2026-08-01T22:33:41.015806+00:00'

@@ -72,3 +72,4 @@ entries:
       CADENCE: default 30s tick. Ship the prober loop DISABLED by default per `leaning-beat-schedule-must-ship-disabled` — an operator starts it explicitly.
 
       FUTURE: multi-vantage triangulation (same trail probed from home Mac + a Fly instance) is why Vantage exists as a model on day one rather than a hardcoded constant. Do not build the second vantage yet.
+    created_at: '2026-08-01T17:51:02.667712+00:00'
