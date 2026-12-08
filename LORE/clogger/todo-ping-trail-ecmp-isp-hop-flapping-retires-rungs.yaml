@@ -22,6 +22,8 @@ entries:
     Current workaround in the field: both alternating hops are left active at depth 3, both labelled isp_hop, so attribution aggregates them as one tier (the same way public_dns already carries 1.1.1.1 + 8.8.8.8, with the level RTT taken as the MIN across answering probes). That is coherent, but it was set by hand — the next discover_trail will retire one of them again.
 
     Scope note: left as a todo rather than fixed inline because it is not in spec-ping-trail-control-plane-and-rfc1918-classification, and the right fix needs a judgement call about how many passes of absence should count as evidence.
+
+    Triage note: 2026-12-08 small-apps lane: one model field plus a counter in apply_ladder and tests; the choice between N missed passes and tier-wide retire is a design call inside the build.
   dont: 'DON''T fix this by disabling deactivate_missing wholesale — a rung that genuinely leaves the
     path must still be retirable, and the v2 test test_a_clean_pass_still_retires_a_rung_that_genuinely_left_the_path
     pins that. DON''T merge the two hops into one rung: they are distinct devices and their individual
@@ -35,4 +37,8 @@ entries:
   do_also: 'Reference implementation to read first: ping_trail/app/trail/services.py apply_ladder (the
     deactivate_missing branch), ping_trail/app/trail/discovery.py is_degraded, and ping_trail/app/trail/management/commands/discover_trail.py
     (the DEGRADED PASS guard added in v2). Tests live in app/trail/tests/test_classification.py::DegradedDiscoveryNeverRetiresARungTest.'
+  effort: M
+  impact: medium
+  triaged_at: '2026-12-08T01:38:59.672410+00:00'
+  triaged_by: 117e3d5f-e037-47f5-b100-23044db7a76c
   created_at: '2026-08-01T22:33:41.015806+00:00'
